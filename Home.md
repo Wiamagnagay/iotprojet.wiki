@@ -39,4 +39,4 @@ depot/images/                              schémas, captures, photos
 |---|
 | Wiam Agnagay |
 | Aya Fettah |
-| *(à compléter)* |
+| Lucas Rodriguez |
