@@ -1,4 +1,3 @@
-
 # Mini-projet SEB – Surveillance cardiaque connectée
 
 **Cours** : Systèmes Embarqués Biomédicaux – ISIS (INSA), 4e année
@@ -6,7 +5,9 @@
 
 Notre prototype mesure le **pouls** et la **saturation en oxygène** d'une personne âgée. Il affiche les mesures en temps réel sur un **dashboard Node-RED** et déclenche une **alarme** (dashboard, LED, buzzer) quand le pouls sort de la plage normale. Un soignant acquitte l'alarme avec un bouton. Un ESP32 de **diagnostic**, relié en I2C, affiche l'état de fonctionnement du système.
 
-<img width="1245" height="700" alt="1" src="https://github.com/user-attachments/assets/46ac05ee-0387-4e84-9685-c3390fee2b6c" />
+<img src="images/photo_prototype.jpg" alt="Photo du prototype" width="420">
+
+![Architecture du projet](images/architecture.png)
 
 ## Pages du wiki
 
@@ -19,15 +20,17 @@ Notre prototype mesure le **pouls** et la **saturation en oxygène** d'une perso
 
 ## Contenu du dépôt
 
+Code source et flow Node-RED : dossier [`depot/`](https://github.com/Wiamagnagay/iotprojet/tree/main/depot) du dépôt.
+
 ```text
-code/
+depot/code/
   esp32_principal/esp32_principal.ino      Nœud Principal (capteur + esclave I2C + MQTT, FreeRTOS)
   esp32_diagnostic/esp32_diagnostic.ino    Nœud de diagnostic (maître I2C, moniteur série)
   esp32_pilotage/esp32_pilotage.ino        Nœud de pilotage (LED, LED verte, buzzer, bouton)
   outils/diagnostic_capteur/               outil : trouve sur quelles broches répond le capteur
-node-red/
+depot/node-red/
   flow_nodered_seb.json                    flow Node-RED (à importer)
-images/                                    schémas, captures, photos
+depot/images/                              schémas, captures, photos
 ```
 
 ## Équipe
@@ -35,5 +38,5 @@ images/                                    schémas, captures, photos
 | Membre |
 |---|
 | Wiam Agnagay |
-| Aya fettah | 
-| *(à compléter)* | 
+| Aya Fettah |
+| *(à compléter)* |
