@@ -228,7 +228,7 @@ Le flow ([`depot/node-red/flow_nodered_seb.json`](https://github.com/Wiamagnagay
    Les nœuds **TEST : …** permettent de simuler un pouls élevé, un pouls bas, un pouls normal ou un appui sur le bouton, sans les ESP32.
 3. **Nœud de pilotage.** L'état du bouton (`seb/bouton`) est affiché par un interrupteur du dashboard. L'interrupteur « LED » du dashboard publie `on`/`off` sur `seb/led/cmd`.
 
-**Le dashboard** est accessible à l'adresse `http://<IP de la Raspberry>:1880/dashboard/cardio-seb`. Il comporte 3 groupes :
+**Le dashboard** est accessible à l'adresse `http://172.18.32.44:1880/dashboard/cardio-seb`. Il comporte 3 groupes :
 - **Mesures du capteur** : courbe du pouls, courbe de la SpO2 et état du capteur ;
 - **Alarme** : état de l'alarme, avec une notification rouge quand elle se déclenche ;
 - **Nœud de pilotage** : état du bouton et commande de la LED.
