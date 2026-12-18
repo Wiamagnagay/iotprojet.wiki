@@ -89,7 +89,8 @@ Une personne âgée qui vit seule souffre de **fibrillation auriculaire (FA) par
 | Entraînement | 1 138 | 549 | 151 | **1 838 ECG** |
 | Test | 281 | 136 | 39 | **456 ECG** |
 
-- Personne dans le groupe n'a de FA : la classe `fa` vient uniquement de PhysioNet. Pour la démonstration, le Nœud cardiaque **rejoue 3 ECG réels du jeu de test** (2 FA, 1 normal, fichier `demo_ecg.h`), jamais vus pendant l'entraînement : le calcul (pics R, intervalles R-R, IA) reste fait sur l'ESP32.
+<img width="1852" height="276" alt="image" src="https://github.com/user-attachments/assets/3e1784e9-9210-4c31-aa35-28e63fe3d864" />
+
 
 ### IA du pilulier : protocole de collecte du groupe
 
