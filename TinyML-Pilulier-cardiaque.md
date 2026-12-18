@@ -41,8 +41,6 @@ Une personne âgée qui vit seule souffre de **fibrillation auriculaire (FA) par
 4. **surveiller** le rythme après la prise ;
 5. **alerter** en cas de problème (LED rouge rapide, sirène, notification au médecin) : pilule non prise, deuxième prise, pilulier tombé, FA qui persiste après la prise.
 
-> ⚠️ **Projet pédagogique.** Le système ne pose pas de diagnostic et ne choisit pas de traitement : il rappelle une consigne déjà prescrite et vérifie qu'elle est suivie. Les doses et les indications relèvent du médecin.
-
 ---
 
 ## 2. Architecture mise à jour
