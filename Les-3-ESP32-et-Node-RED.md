@@ -42,12 +42,9 @@ Cette page explique **ce que fait chaque programme** de la partie 2 et **comment
 **Détecteur des pics R** (type Pan-Tompkins simplifié) : ligne de base retirée (moyenne glissante 0,2 s), dérivée, mise au carré, intégration sur 0,12 s, seuil adaptatif à 35 % d'un niveau qui décroît (demi-vie 1 s), période réfractaire de 0,25 s, 2 s de démarrage. Les intervalles R-R hors de 200 à 2 500 ms sont ignorés.
 
 **Moniteur série (115 200 bauds)**
-```
-[ECG] Electrodes OK : analyse en cours (20 battements avant le 1er resultat)
-[IA] normal (confiance 0.97) | inference … ms | 74 bpm | capteur | …
-[ECG] Electrode decollee : analyse en pause (LO+=1, LO-=0)
-[PERF] RAM libre … o (minimum … o) | pile libre tacheIA … o | Flash utilisee … o sur … o
-```
+
+<img width="1852" height="276" alt="image" src="https://github.com/user-attachments/assets/76900a67-64a3-4e7a-854e-5e66798a2781" />
+
 
 **Mode démo** : le bouton « Rejouer une FA réelle » du dashboard publie `fa` sur `seb/coeur/demo`. La carte remplace alors l'AD8232 par un ECG réel du jeu de test, échantillon par échantillon à 250 Hz : la détection des pics R et l'IA restent faites sur l'ESP32. `stop` revient au capteur.
 
