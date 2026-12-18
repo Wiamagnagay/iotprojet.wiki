@@ -232,10 +232,8 @@ La version float32 obtient **86,79 %** sur le jeu de test.
 Quand le test affiche `electrodes OK` et un ECG qui bouge, revenez à `esp32_cardiaque.ino`. Après `[ECG] Electrodes OK`, il faut **20 battements** (environ 20 s) avant la première ligne `[IA]`. Restez immobile pendant ce temps.
 
 Moniteur série (115200 bauds), exemple de format :
-```
-[IA] normal (confiance 0.97) | inference 0.85 ms | 74 bpm | capteur | bruit 0.01 fa 0.02 normal 0.97
-```
 
+<img width="1852" height="276" alt="image" src="https://github.com/user-attachments/assets/be10efeb-eb9c-4118-b281-75c2f1294207" />
 ---
 
 ## 12. Améliorations possibles
